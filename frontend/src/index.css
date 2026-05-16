@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #090914; color: #f8fafc; font-family: Inter, system-ui, sans-serif; }
+.gradient-text { background: linear-gradient(90deg, #e9d5ff, #22d3ee, #f9a8d4); -webkit-background-clip: text; color: transparent; }
+.image-upload-zone { background: rgba(255,255,255,0.035); border: 1px dashed rgba(255,255,255,0.18); transition: 180ms ease; }
+.image-upload-zone.drag-over { border-color: #22d3ee; background: rgba(34,211,238,0.08); transform: scale(1.01); }
+.glass { background: rgba(17, 17, 34, 0.78); border: 1px solid rgba(255,255,255,0.11); backdrop-filter: blur(18px); }
